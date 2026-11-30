@@ -15,7 +15,7 @@ for (const { path, contact, copy } of [
       report: [/grouped by severity/, /check behind each/, /board map/i, /close-ups/, /EMC maps/, /what was not checked and why/],
       targets: /5 microcontroller families and 2 Raspberry Pi generations/,
       linux: /boot Linux to a shell, with userspace GPIO reaching the board model/,
-      note: /34-page report/,
+      note: /62-page report/,
     },
   },
   {
@@ -32,7 +32,7 @@ for (const { path, contact, copy } of [
       report: [/gegroepeerd naar ernst/, /onderliggende controle/, /overzicht van het board/, /detailbeelden/, /EMC-kaarten/, /wat niet is gecontroleerd en waarom/],
       targets: /5 microcontrollerfamilies en 2 Raspberry Pi-generaties/,
       linux: /starten Linux op tot een shell, met GPIO vanuit userspace verbonden met het boardmodel/,
-      note: /34 pagina/,
+      note: /62 pagina/,
     },
   },
 ]) {
